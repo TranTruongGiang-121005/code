@@ -1,0 +1,4 @@
+ guest :EM
+ paid :1000
+ room :306
+ months :dat
